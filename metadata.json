@@ -1,0 +1,6 @@
+{
+  "name": "AI Buxgalter BHMS",
+  "description": "O'zbekiston milliy buxgalteriya standartlari (BHMS) asosidagi universal buxgalteriya va korxona boshqaruvi tizimi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
